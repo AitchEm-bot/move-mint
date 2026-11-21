@@ -901,10 +901,51 @@ export function Privacy() {
           </div>
         </div>
 
+        <div className="card ink lit stack g12">
+          <p className="lbl">Apple Health &amp; Health Connect</p>
+          <h3 style={{ fontSize: 'var(--h3)' }}>How we use your health data</h3>
+          <p className="sm">With your permission, Move-Mint reads one thing from Apple Health (iPhone)
+            or Health Connect (Android): your daily step count. We never write anything back to
+            Apple Health or Health Connect.</p>
+          <p className="sm">We use your step count only to run the app for you:</p>
+          <ul className="sm" style={{ margin: 0, paddingLeft: 22, lineHeight: 1.9 }}>
+            <li>to work out the points you earn and your progress toward your daily goal</li>
+            <li>to keep your step history and streak</li>
+            <li>if you add friends, to show them your step totals for today and this week (see below)</li>
+          </ul>
+          <p className="sm">Health data is <strong>never sold</strong>, <strong>never used for advertising
+            or marketing</strong>, and never used for data mining or profiling. We do not share it with
+            advertisers, data brokers or any other third party, and we do not store it in iCloud.
+            It is kept on Move-Mint&rsquo;s own servers for as long as you have an account, and deleted
+            when you delete your account.</p>
+        </div>
+
+        <div className="grid c2">
+          <div className="card ink stack g12">
+            <h3 style={{ fontSize: 'var(--h3)' }}>Friends see only what you&rsquo;d expect</h3>
+            <p className="sm">Friends are people you added or accepted yourself. They see your username,
+              profile photo, your step totals for today and this week, your daily step goal, your streak, and any cheers
+              you send. They never see your email, phone number, points balance or rewards. Remove a
+              friend at any time and they stop seeing your steps.</p>
+          </div>
+          <div className="card ink stack g12">
+            <h3 style={{ fontSize: 'var(--h3)' }}>Notifications</h3>
+            <p className="sm">Step reminders are scheduled on your phone. To send friend notifications we
+              store a push token for your device, which is removed when you sign out or delete your
+              account. Turn any type off under Profile → Notifications.</p>
+          </div>
+        </div>
+
         <div className="card lit-v stack g12">
-          <h3 style={{ fontSize: 'var(--h3)' }}>You can withdraw access at any time</h3>
+          <h3 style={{ fontSize: 'var(--h3)' }}>You can withdraw access or delete everything</h3>
           <p className="sm">Revoke Move-Mint&rsquo;s permission in Apple Health or Health Connect and
-            syncing stops immediately. Delete your account and we remove your step history.</p>
+            syncing stops immediately.</p>
+          <p className="sm">To delete your account, open the app and go to <strong>Profile → Delete
+            account</strong>. This permanently deletes your account and everything tied to it: your
+            profile, step history, streak, points, redemptions, friends and push tokens. It happens
+            straight away and can&rsquo;t be undone. If you can&rsquo;t get into the app, email{' '}
+            <a href="mailto:info@move-mintapp.com" style={{ color: 'var(--blush)' }}>info@move-mintapp.com</a>{' '}
+            from the address on your account and we&rsquo;ll delete it for you.</p>
         </div>
 
         <div className="card ink lit-b stack g8">
@@ -913,6 +954,7 @@ export function Privacy() {
             The full legal policy is published before the app launches. If anything here is unclear,
             write to <a href="mailto:info@move-mintapp.com" style={{ color: 'var(--blush)' }}>
             info@move-mintapp.com</a> and a person will answer.</p>
+          <p className="sm" style={{ opacity: 0.7 }}>Last updated 21 November 2026.</p>
         </div>
       </div>
     </section>
