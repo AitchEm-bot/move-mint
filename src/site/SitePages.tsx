@@ -865,12 +865,14 @@ export function Privacy() {
               <li>Daily step count from Apple Health or Health Connect</li>
               <li>The account details you enter yourself</li>
               <li>Which rewards you redeem, and when</li>
+              <li>Your location, only during a workout you start</li>
             </ul>
           </div>
           <div className="card pink stack g16">
             <p className="lbl">We never read</p>
             <ul className="sm" style={{ margin: 0, paddingLeft: 22, lineHeight: 2 }}>
-              <li>Heart rate, sleep, weight or workouts</li>
+              <li>Heart rate, sleep or weight</li>
+              <li>Your location when no workout is running</li>
               <li>Contacts, photos or messages</li>
               <li>Your card details — you pay the partner directly</li>
             </ul>
@@ -878,14 +880,23 @@ export function Privacy() {
         </div>
 
         <div className="card lit-v stack g12">
-          <p className="lbl v">Location · not today</p>
-          <h3 style={{ fontSize: 'var(--h3)' }}>One thing we may ask for later</h3>
-          <p className="sm">Move-Mint does not use your location, and the app does not ask for it today.
-            There is one use we are considering for the future: letting the app tell you when you are
-            walking near a partner, so points get spent rather than saved up and forgotten.</p>
-          <p className="sm">If we build it, the app will ask you first and it stays off until you say
-            yes. You can turn it off again whenever you like, and nothing about your steps, your points
-            or your rewards depends on it. We will update this page before anything changes.</p>
+          <p className="lbl v">Location · workouts and the Explore map</p>
+          <h3 style={{ fontSize: 'var(--h3)' }}>Location only while a workout runs</h3>
+          <p className="sm">When you start a walk or run in the app, Move-Mint uses your phone&rsquo;s GPS
+            to measure the distance and fill in the areas of Bahrain you&rsquo;ve walked on the Explore
+            map. Tracking starts when you press Start and stops when you finish. It continues with the
+            screen locked during that workout only: your iPhone shows the location indicator and Android
+            shows a &ldquo;Workout in progress&rdquo; notification. The app asks only for &ldquo;While
+            using the app&rdquo; permission and never tracks you otherwise.</p>
+          <p className="sm"><strong>Your route stays on your phone.</strong> Our servers receive only the
+            workout summary (type, time, distance, steps) and the map tiles you passed through. A tile is
+            a hexagon about 600 metres across, so the server never receives your exact path. Routes kept
+            on your phone are cleared after 60 days, when you sign out, or when you delete the workout.</p>
+          <p className="sm">Location is <strong>never sold</strong>, never used for advertising, and never
+            shared with partners or other third parties. Friends can see when you finish an area on the
+            map, but never your routes or tiles. Delete any workout under Explore → Recent workouts and its
+            tiles go with it. You can turn location off in your phone&rsquo;s settings at any time; steps,
+            points and rewards keep working without it.</p>
         </div>
 
         <div className="grid c2">
@@ -924,15 +935,18 @@ export function Privacy() {
           <div className="card ink stack g12">
             <h3 style={{ fontSize: 'var(--h3)' }}>Friends see only what you&rsquo;d expect</h3>
             <p className="sm">Friends are people you added or accepted yourself. They see your username,
-              profile photo, your step totals for today and this week, your daily step goal, your streak, and any cheers
-              you send. They never see your email, phone number, points balance or rewards. Remove a
+              profile photo, your step totals for today and this week, your daily step goal, your streak,
+              any reactions or dares you send them, your step total during a dare you both accepted, and
+              when you finish an area on the map. They never see your email, phone number, points balance or rewards. Remove a
               friend at any time and they stop seeing your steps.</p>
           </div>
           <div className="card ink stack g12">
             <h3 style={{ fontSize: 'var(--h3)' }}>Notifications</h3>
-            <p className="sm">Step reminders are scheduled on your phone. To send friend notifications we
-              store a push token for your device, which is removed when you sign out or delete your
-              account. Turn any type off under Profile → Notifications.</p>
+            <p className="sm">Step reminders, morning kickoffs, streak savers, milestones and area reminders
+              are scheduled on your phone. For friend, dare, weekly recap and reward notifications we store
+              a push token for your device, plus your notification choices, quiet hours and time zone,
+              which are removed when you sign out or delete your account. Choose times, quiet hours and
+              turn any type off under Profile → Notifications.</p>
           </div>
         </div>
 
@@ -942,7 +956,8 @@ export function Privacy() {
             syncing stops immediately.</p>
           <p className="sm">To delete your account, open the app and go to <strong>Profile → Delete
             account</strong>. This permanently deletes your account and everything tied to it: your
-            profile, step history, streak, points, redemptions, friends and push tokens. It happens
+            profile, step history, streak, points, redemptions, friends, reactions, dares, workouts, map
+            tiles and push tokens. It happens
             straight away and can&rsquo;t be undone. If you can&rsquo;t get into the app, email{' '}
             <a href="mailto:info@move-mintapp.com" style={{ color: 'var(--blush)' }}>info@move-mintapp.com</a>{' '}
             from the address on your account and we&rsquo;ll delete it for you.</p>
@@ -954,7 +969,7 @@ export function Privacy() {
             The full legal policy is published before the app launches. If anything here is unclear,
             write to <a href="mailto:info@move-mintapp.com" style={{ color: 'var(--blush)' }}>
             info@move-mintapp.com</a> and a person will answer.</p>
-          <p className="sm" style={{ opacity: 0.7 }}>Last updated 21 November 2026.</p>
+          <p className="sm" style={{ opacity: 0.7 }}>Last updated 22 November 2026.</p>
         </div>
       </div>
     </section>
